@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270" role="img" aria-labelledby="t d">
+<title id="t">motion-video-test</title><desc id="d">Video frames with moving dots feed a network. An early and a late layer are highlighted.</desc>
+<defs><clipPath id="c"><rect width="480" height="270" rx="16"/></clipPath><pattern id="g" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0H10M0 0V10" stroke="#10243e" stroke-opacity=".55" stroke-width="2.4"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="480" height="270" fill="#10243e"/>
+<rect width="480" height="270" fill="#17324d"/>
+<rect x="66" y="48" width="150" height="130" rx="6" fill="#1b3c56" stroke="#8fb5c6" stroke-width="2"/>
+<rect x="50" y="66" width="150" height="130" rx="6" fill="#1f4560" stroke="#8fb5c6" stroke-width="2"/>
+<rect x="34" y="84" width="150" height="130" rx="6" fill="#24506a" stroke="#8fb5c6" stroke-width="2"/>
+<path d="M61 113L43 95" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="43" cy="95" r="4.5" fill="#f7f4ea"/>
+<path d="M92 113L86 95" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="86" cy="95" r="4.5" fill="#f7f4ea"/>
+<path d="M123 113L129 95" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="129" cy="95" r="4.5" fill="#f7f4ea"/>
+<path d="M154 113L172 95" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="172" cy="95" r="4.5" fill="#f7f4ea"/>
+<path d="M61 137L43 131" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="43" cy="131" r="4.5" fill="#f7f4ea"/>
+<path d="M92 137L86 131" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="86" cy="131" r="4.5" fill="#f7f4ea"/>
+<path d="M123 137L129 131" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="129" cy="131" r="4.5" fill="#f7f4ea"/>
+<path d="M154 137L172 131" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="172" cy="131" r="4.5" fill="#f7f4ea"/>
+<path d="M61 161L43 167" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="43" cy="167" r="4.5" fill="#f7f4ea"/>
+<path d="M92 161L86 167" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="86" cy="167" r="4.5" fill="#f7f4ea"/>
+<path d="M123 161L129 167" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="129" cy="167" r="4.5" fill="#f7f4ea"/>
+<path d="M154 161L172 167" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="172" cy="167" r="4.5" fill="#f7f4ea"/>
+<path d="M61 185L43 203" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="43" cy="203" r="4.5" fill="#f7f4ea"/>
+<path d="M92 185L86 203" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="86" cy="203" r="4.5" fill="#f7f4ea"/>
+<path d="M123 185L129 203" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="129" cy="203" r="4.5" fill="#f7f4ea"/>
+<path d="M154 185L172 203" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/><circle cx="172" cy="203" r="4.5" fill="#f7f4ea"/>
+<rect x="268" y="50" width="28" height="170" rx="5" fill="#4d7d8c"/>
+<path d="M299 135h12" stroke="#8fb5c6" stroke-width="2.5"/>
+<rect x="314" y="65" width="28" height="140" rx="5" fill="#ffc857"/>
+<path d="M345 135h12" stroke="#8fb5c6" stroke-width="2.5"/>
+<rect x="360" y="80" width="28" height="110" rx="5" fill="#4d7d8c"/>
+<path d="M391 135h12" stroke="#8fb5c6" stroke-width="2.5"/>
+<rect x="406" y="95" width="28" height="80" rx="5" fill="#ffc857"/>
+<path d="M224 135h36" stroke="#8fb5c6" stroke-width="2.5"/>
+</g></svg>
