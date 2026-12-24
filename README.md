@@ -1,4 +1,4 @@
-![From pixels to perception: a pixel Himalayan range joined by prayer flags to the visual area of a brain](assets/banner.svg)
+![One line runs from an eye to a brain](assets/banner.svg)
 
 # Jesis Upadhayaya
 
